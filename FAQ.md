@@ -14,11 +14,12 @@ In the `trace.h` file you will see these lines:
 //#define TRACE_POSIX
 //#define FULLTRACE
 ```
-1. Edit the `trace.h` file and remove the '//' from the TRACE_POSIX line.
-2. cd to base directory of the dependent node_module:
-e.g. `cd ~/.node-red/node_modules/node-red-contrib-energenie-ener314rt/node_modules/energenie-ener314rt`
-3. Recompile `energenie-ener314rt` by: `node-gyp configure build`.
-4. Restart node-red, e.g: `node-red-stop; node-red-start` - doing it this way will show the log in your terminal window.
+1. Install node-gyp  `sudo install -g node-gyp`.
+2. Edit the `trace.h` file and remove the '//' from the TRACE_POSIX line.
+3. cd to base directory of the dependent node_module:
+e.g. `cd ~/.node-red/node_modules/node-red-contrib-energenie-ener314rt/node_modules/energenie-ener314rt`.
+4. Recompile `energenie-ener314rt` by: `node-gyp configure build`.
+5. Restart node-red, e.g: `node-red-stop; node-red-start` - doing it this way will show the log in your terminal window.
 
 There is also a mode FULLTRACE which gives a ton more info, you can remove the comments from that line as well if just removing TRACE_POSIX is'nt enough.
 
